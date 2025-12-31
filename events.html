@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Events | Gitam Events Hub</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8fbff;
+      color: #1e293b;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 14px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #2563eb;
+      letter-spacing: 1px;
+    }
+
+    .nav a {
+      margin-left: 18px;
+      text-decoration: none;
+      color: #475569;
+      font-size: 0.95rem;
+    }
+
+    .nav a:hover {
+      color: #2563eb;
+    }
+
+    /* Page Header */
+    .page-header {
+      background: #e8f2ff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .page-header h1 {
+      color: #1d4ed8;
+      margin-bottom: 10px;
+    }
+
+    .page-header p {
+      color: #475569;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    /* Events Section */
+    .section {
+      padding: 60px 24px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
+    }
+
+    .event-card {
+      background: white;
+      padding: 26px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      border-left: 5px solid #2563eb;
+    }
+
+    .event-card h3 {
+      color: #1e40af;
+      margin-bottom: 8px;
+    }
+
+    .event-meta {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 10px;
+    }
+
+    .event-card p {
+      font-size: 0.95rem;
+      color: #475569;
+    }
+
+    .event-card button {
+      margin-top: 14px;
+      padding: 8px 16px;
+      border: none;
+      background: #2563eb;
+      color: white;
+      font-size: 0.85rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .event-card button:hover {
+      background: #1e40af;
+    }
+
+    /* Footer */
+    footer {
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      text-align: center;
+      padding: 18px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<div class="top-bar">
+  <div class="brand">Gitam University</div>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+  </div>
+</div>
+
+<!-- Page Header -->
+<section class="page-header">
+  <h1>Upcoming Events</h1>
+  <p>
+    Browse academic, technical, cultural, and sports events happening across Gitam campuses.
+  </p>
+</section>
+
+<!-- Events List -->
+<section class="section">
+  <div class="grid">
+
+    <div class="event-card">
+      <h3>AI & Machine Learning Workshop</h3>
+      <div class="event-meta">📅 12 March 2025 • 📍 Vizag Campus</div>
+      <p>
+        A hands-on workshop introducing machine learning concepts and real-world applications.
+      </p>
+      <button onclick="window.location.href='register.html'">
+  Register
+</button>
+
+    </div>
+
+    <div class="event-card">
+      <h3>24-Hour Hackathon</h3>
+      <div class="event-meta">📅 20 March 2025 • 📍 Hyderabad Campus</div>
+      <p>
+        Team-based coding competition focused on innovation and problem solving.
+      </p>
+<button onclick="window.location.href='register.html'">
+  Register
+</button>    </div>
+
+    <div class="event-card">
+      <h3>Annual Cultural Fest</h3>
+      <div class="event-meta">📅 5 April 2025 • 📍 Bengaluru Campus</div>
+      <p>
+        A celebration of music, dance, drama, and creative performances.
+      </p>
+<button onclick="window.location.href='register.html'">
+  Register
+</button>    </div>
+
+    <div class="event-card">
+      <h3>Inter-College Sports Meet</h3>
+      <div class="event-meta">📅 18 April 2025 • 📍 Vizag Campus</div>
+      <p>
+        Competitive sports events promoting teamwork, fitness, and sportsmanship.
+      </p>
+<button onclick="window.location.href='register.html'">
+  Register
+</button>    
+</div>
+  </div>
+</section>
+</body>
+</html>
